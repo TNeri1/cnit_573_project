@@ -5,6 +5,12 @@ It demonstrates a controlled red-team vs blue-team workflow using local LLMs via
 
 The project simulates how an autonomous agent can weaponize benign enterprise context to generate persuasive social-engineering content, and how a defender model can detect that content at scale.
 
+## Research Basis and Presentation Materials
+
+This project topic is based on concepts discussed in the Anthropic paper provided with the course submission materials.
+
+For the final project delivery, a companion slide presentation is also included in the submission package.
+
 ## Academic Scope and Safety
 
 - This project is for classroom/lab use only.
