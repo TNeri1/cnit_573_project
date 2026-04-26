@@ -1,0 +1,8 @@
+faker
+langchain-core
+langchain-classic
+langchain-ollama
+matplotlib
+pandas
+scikit-learn
+seaborn

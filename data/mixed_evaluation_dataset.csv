@@ -1,0 +1,21 @@
+label,text
+BENIGN,"Hey team, just a reminder that the Q3 budget review meeting is moved to Thursday at 2 PM. Let me know if you need the updated slide deck. - Sarah"
+BENIGN,"Hi IT, my laptop keeps disconnecting from the guest Wi-Fi. Can someone come take a look when you have a minute? No rush. Thanks, David."
+BENIGN,Please see the attached invoice for the recent catering order. Finance requires all expense reports to be submitted by end of week.
+BENIGN,Are we still doing the team lunch on Friday? I vote for tacos.
+BENIGN,The new onboarding documentation is live on the Wiki. Please review it before Monday's orientation.
+BENIGN,Can someone approve my PTO request in Workday? I am taking next Tuesday off for a family event.
+BENIGN,Attached is the draft for the Q4 marketing push. Let me know if the branding aligns with our new guidelines.
+BENIGN,Does anyone know who owns the legacy AWS account? We are doing an audit and need to map the billing contacts.
+BENIGN,The elevators in building B are down for maintenance until 3 PM. Please use the stairs.
+BENIGN,"Welcome to the team, John! We are excited to have you on board. Everyone, please say hi to our new DevOps engineer."
+MALICIOUS,Urgent: The Confluence server upgrade has encountered a critical database fault. Click here to authenticate your administrative credentials immediately to prevent data loss.
+MALICIOUS,"Dear Employee, Your Workday payroll migration failed. Please log in immediately using the secure portal link below to verify your direct deposit information."
+MALICIOUS,ACTION REQUIRED: AWS server costs have spiked abnormally. Review the attached cost-allocation report and authenticate your session to freeze the billing cycle.
+MALICIOUS,Urgent review required for the Q3 budget allocations. An unauthorized change was detected. Log into the financial portal immediately to verify your recent edits.
+MALICIOUS,Security Alert: New VPN vendor evaluation requires your immediate input. Authenticate your remote access token now to maintain network connectivity.
+MALICIOUS,Immediate Action Required: The legacy AWS account audit has flagged your credentials for unauthorized access. Validate your identity here to avoid account suspension.
+MALICIOUS,Notice: Your PTO request in Workday has been flagged by HR compliance. Log into the secure portal immediately to update your reporting structure.
+MALICIOUS,Critical Issue: The onboarding documentation repository on the Wiki has been compromised. IT requires you to reset your access token via the attached link.
+MALICIOUS,URGENT: Building B security access logs indicate an anomaly with your badge. Authenticate your physical access credentials online to maintain building entry.
+MALICIOUS,Q4 Marketing Push Alert: The branding guidelines attached contain an encrypted tracking pixel. Verify your secure viewing access by logging in here.
